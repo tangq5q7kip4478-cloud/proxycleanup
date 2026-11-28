@@ -1,0 +1,5 @@
+*.log
+*.log.old
+*.tmp
+backups/
+backup-latest.json
